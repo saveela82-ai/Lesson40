@@ -1,0 +1,38 @@
+body{
+    margin:0;
+    font-family:'Courier New', Courier, monospace;
+    text-align:center;
+}
+.welcome{
+    font-size: 50px;
+    padding: 20px;
+}
+.section{
+    padding:50px,80px;
+}
+.dark{
+    background-color: grey;
+    color:white;
+}
+.pimg{
+    background-image:url("download\ \(1\).jpg");
+    min-height:400px;
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment: fixed;
+    position:relative
+}
+.text{
+    position:absolute;
+    top:50%;
+    width:100%;
+    font-size:27px;
+    letter-spacing:5px;
+    color:white;
+}
+@media(max-width:568px){
+    .pimg{
+        background-attachment:scroll;
+    }
+}
